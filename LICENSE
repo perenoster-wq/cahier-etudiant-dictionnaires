@@ -1,0 +1,9 @@
+Les fichiers de dictionnaire de ce dépôt (*.cedico.json) contiennent des données issues du Wiktionnaire
+en français (https://fr.wiktionary.org), © les contributeurs du Wiktionnaire.
+
+Ils sont distribués sous licence Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International
+(CC BY-SA 4.0) : https://creativecommons.org/licenses/by-sa/4.0/legalcode.fr
+
+Modifications : extraction automatique (wiktextract, kaikki.org), sélection des langues français, anglais, latin,
+grec ancien et hébreu, définitions raccourcies (320 caractères, 8 sens et un exemple par sens au maximum),
+regroupement des formes fléchies et ajout de traductions inverses.

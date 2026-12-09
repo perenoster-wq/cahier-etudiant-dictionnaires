@@ -1,0 +1,24 @@
+Dictionnaires pour Cahier Étudiant — modules hors ligne
+======================================================
+
+Fichiers (à importer dans l’application : 📖 Dictionnaire > Gérer > Importer) :
+- Dictionnaire-fr.cedico.json            Français complet : définitions courtes et détaillées, exemples, étymologie, synonymes, contraires, traductions (70 Mo ; ~350 Mo une fois installé)
+- Dictionnaire-fr-essentiel.cedico.json  Français léger : 3 sens par mot, synonymes, traductions (37 Mo) — conseillé sur téléphone
+- Dictionnaire-en.cedico.json            Anglais ⇄ français (10 Mo)
+- Dictionnaire-la.cedico.json            Latin ⇄ français, formes fléchies analysées (6 Mo)
+- Dictionnaire-grc.cedico.json           Grec ancien ⇄ français, formes fléchies analysées (2 Mo)
+- Dictionnaire-he.cedico.json            Hébreu biblique et moderne ⇄ français (0,2 Mo)
+
+Installez seulement ceux qui vous servent. Installer à nouveau un module le remplace (mise à jour).
+Le module français complet et le module essentiel occupent la même place : l’un remplace l’autre.
+
+Source et licence
+Contenu issu du Wiktionnaire en français (https://fr.wiktionary.org), rédigé par ses contributeurs bénévoles,
+extrait avec wiktextract (https://kaikki.org/frwiktionary, données du 09/12/2026).
+Licence Creative Commons Attribution – Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0) :
+https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+Vous pouvez copier et redistribuer ces fichiers, y compris modifiés, à condition de citer la source et de garder la même licence.
+Les définitions insérées dans un cahier indiquent « (Wiktionnaire) ».
+
+Les fichiers ont été produits automatiquement (script outils-dictionnaires.py dans les sources Windows) :
+définitions raccourcies à 320 caractères, 8 sens et un exemple par sens au maximum.
