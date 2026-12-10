@@ -14,7 +14,7 @@ Modules de dictionnaire hors ligne pour l’application **Cahier Étudiant** (Wi
 ## Installer
 
 - **Windows** : dans un cahier, 📖 Dictionnaire › Gérer › bouton ⬇ de la langue voulue. Il faut internet une seule fois.
-- **Android** : 📖 Dictionnaire › Gérer › ⬇ › « Copier le lien », collez-le dans Chrome pour télécharger le fichier, puis « Importer le fichier téléchargé ».
+- **Android** : pareil, 📖 Dictionnaire › Gérer › bouton ⬇ : le dictionnaire se télécharge et s’installe dans l’application (Wi-Fi conseillé pour le français). Si le téléchargement échoue, l’application propose de copier le lien, de télécharger le fichier avec Chrome, puis de l’importer.
 - Ou téléchargez un fichier ci-dessus et importez-le : 📖 Dictionnaire › Gérer › Importer un fichier dictionnaire.
 
 Les fichiers commencent par `CEDICO1` puis contiennent des données JSON Lines compressées (gzip) ; ils ne s’ouvrent pas dans un éditeur de texte.
